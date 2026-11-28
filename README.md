@@ -199,6 +199,7 @@ To reduce future rework:
 When mobile is approved for a later phase, a native shell and platform integrations can be introduced without moving business rules out of Spring Boot. Some mobile-specific navigation, secure storage, push notification and native device integration work will still be needed.
 
 
+
 ## Intentionally deferred
 
 This is the platform foundation, not the full commerce application. Subscription, customer, product, branch, inventory, recipes, production, orders, payments, OTP, notifications and admin workflows will be implemented as explicit features with tests and Liquibase migrations.
